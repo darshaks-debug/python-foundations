@@ -184,3 +184,13 @@
 - **Learned:** How to implement the ReAct (Reasoning and Acting) loop manually. Discovered that a `while True:` loop is required to allow the agent to chain multiple tool calls together (e.g., search first, then calculate).
 - **Struggled with:** Deprecated models on Groq, deprecated search packages (`duckduckgo-search`, 'ddgs'), and missing the `while` loop which caused the agent to return `None` after the first tool call.
 - **Tomorrow:** Django Primer and System Design.
+
+## Day 31
+- **Built:** A basic Django application to understand the framework. Created a JSON view, wired up URLs, created a model, and explored the built-in Django Admin panel.
+- **Learned:** The difference between FastAPI (micro, async, requires external ORM/migrations) and Django (batteries included, built-in ORM, migrations, and admin).
+- **Tomorrow:** System Design and Cloud (AWS basics).
+
+## Day 32
+- **Built:** Focused on System Design and Cloud architecture. Learned the AWS equivalents for my stack (EC2, S3, IAM). Mapped out the full request flow from the React frontend to the AI and database.
+- **Learned:** How to explain a decoupled architecture in a technical interview. Practiced the 2-minute project pitch.
+- **Tomorrow:** DSA, SQL, and Mock Interviews.
